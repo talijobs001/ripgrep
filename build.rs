@@ -1,3 +1,4 @@
+QB
 fn main() {
     set_git_revision_hash();
     set_windows_exe_options();
