@@ -541,3 +541,4 @@ are unofficially maintained and may not be up to date.
 * [Spanish](https://github.com/UltiRequiem/traducciones/tree/master/ripgrep)
 # QB
 # QB
+# QB
